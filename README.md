@@ -53,3 +53,4 @@ Start the script with:
 <code> pi@Mauersegler:~ $ sudo ./pishrink.sh <Path to Image>/<MYBACKUPIMAGE.img> <Path to shriked Image>/<MYBACKUPIMAGE>_pishrink.img </code>  
 
 If you use the switch -s , the saved image expands the file system of the image during next boot of the maximum size of the sd card you use (File System Expansion).
+Regards
